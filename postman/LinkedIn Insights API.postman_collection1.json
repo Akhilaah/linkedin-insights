@@ -1,0 +1,174 @@
+{
+	"info": {
+		"_postman_id": "d2efb7d9-c3a3-4430-9c80-490d0325b727",
+		"name": "LinkedIn Insights API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "50789623",
+		"_collection_link": "https://akhilaanil619-5556750.postman.co/workspace/akhila-anil's-Workspace~ad160f53-4bde-4014-82bf-ba4bb8a5872f/collection/50789623-d2efb7d9-c3a3-4430-9c80-490d0325b727?action=share&source=collection_link&creator=50789623"
+	},
+	"item": [
+		{
+			"name": "Page Details",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "accept",
+						"value": "application/json"
+					}
+				],
+				"url": {
+					"raw": "{{BaseUrl}}pages/deepsolv",
+					"host": [
+						"{{BaseUrl}}pages"
+					],
+					"path": [
+						"deepsolv"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "PagesList",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "accept",
+						"value": "application/json"
+					}
+				],
+				"url": {
+					"raw": "{{BaseUrl}}pages",
+					"host": [
+						"{{BaseUrl}}pages"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Posts",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "accept",
+						"value": "application/json"
+					}
+				],
+				"url": {
+					"raw": "{{BaseUrl}}pages/deepsolv/posts",
+					"host": [
+						"{{BaseUrl}}pages"
+					],
+					"path": [
+						"deepsolv",
+						"posts"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Employees",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "accept",
+						"value": "application/json"
+					}
+				],
+				"url": {
+					"raw": "{{BaseUrl}}pages/deepsolv/employees",
+					"host": [
+						"{{BaseUrl}}pages"
+					],
+					"path": [
+						"deepsolv",
+						"employees"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Followers",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "accept",
+						"value": "application/json"
+					}
+				],
+				"url": {
+					"raw": "{{BaseUrl}}pages/deepsolv/followers",
+					"host": [
+						"{{BaseUrl}}pages"
+					],
+					"path": [
+						"deepsolv",
+						"followers"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "ai_summary",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "accept",
+						"value": "application/json"
+					}
+				],
+				"url": {
+					"raw": "{{BaseUrl}}pages/deepsolv/ai-summary",
+					"host": [
+						"{{BaseUrl}}pages"
+					],
+					"path": [
+						"deepsolv",
+						"ai-summary"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "BaseUrl",
+			"value": ""
+		}
+	]
+}
